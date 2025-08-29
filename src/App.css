@@ -1,0 +1,18 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  background-color: #f8fbff;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a2b4b;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
